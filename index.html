@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THESUS | Socially & Environmentally Progressive Outdoor Footwear</title>
+    <meta name="description" content="Archive Sale - 50% Off. Comfy All Day. Cosy All Year. Sustainably Made.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --green: #1a3c34;
+            --light-green: #e8f0ee;
+            --gray: #f5f5f5;
+            --dark: #111;
+            --accent: #34a853;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: #fff;
+        }
+        
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+        
+        .top-bar {
+            background: var(--green);
+            color: #fff;
+            text-align: center;
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+        }
+        
+        .main-nav {
+            padding: 1rem 0;
+        }
+        
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--green);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .sale-badge {
+            background: var(--green);
+            color: #fff;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .right-nav {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        
+        .currency {
+            font-size: 0.9rem;
+        }
+        
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?ixlib=rb-4.0.3&auto=format&fit=crop&w=2950&q=80') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 5rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: transparent;
+            color: #fff;
+            border: 2px solid #fff;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background: #fff;
+            color: var(--green);
+        }
+        
+        /* Sections */
+        section {
+            padding: 8rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 4rem;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        
+        .product-card {
+            text-align: center;
+        }
+        
+        .product-card img {
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .product-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            margin-left: 0.5rem;
+        }
+        
+        /* Mission */
+        .mission {
+            background: var(--light-green);
+        }
+        
+        /* Eco Section */
+        .eco {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .eco-img {
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        
+        .eco-content h2 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+        
+        .eco-content p {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Press */
+        .press {
+            text-align: center;
+        }
+        
+        .press-logos {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+            margin: 3rem 0;
+        }
+        
+        .press-logos img {
+            height: 60px;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s;
+        }
+        
+        .press-logos img:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+        
+        /* Instagram */
+        .instagram {
+            background: #fafafa;
+        }
+        
+        .ig-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        
+        .ig-post {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+        
+        .ig-post img {
+            transition: transform 0.5s;
+        }
+        
+        .ig-post:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            text-align: center;
+            padding: 6rem 0;
+        }
+        
+        .newsletter form {
+            max-width: 500px;
+            margin: 2rem auto;
+            display: flex;
+        }
+        
+        .newsletter input {
+            flex: 1;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+        }
+        
+        .newsletter button {
+            padding: 1rem 2rem;
+            background: var(--green);
+            color: #fff;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--green);
+            color: #fff;
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-col h3 {
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-col ul li a:hover {
+            text-decoration: underline;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .payment-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .payment-icons img {
+            height: 30px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            .eco {
+                grid-template-columns: 1fr;
+            }
+            .newsletter form {
+                flex-direction: column;
+            }
+            .newsletter input,
+            .newsletter button {
+                border-radius: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        Free Shipping and Exchanges in the US and Canada - Over $100 USD.
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container main-nav">
+            <div class="nav-content">
+                <a href="#" class="logo">THESUS</a>
+                <div class="nav-links">
+                    <a href="#" class="sale-badge">Archive Sale - 50% Off</a>
+                    <a href="#">Shop All</a>
+                    <a href="#">Shop By Size</a>
+                    <a href="#">About Us</a>
+                </div>
+                <div class="right-nav">
+                    <span class="currency">EGP £ | Egypt</span>
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-user"></i>
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Archive Sale<br>50% Off.</h1>
+                <p>Small Scuffs. Big Savings. No Waste.</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Collections -->
+    <section class="container">
+        <h2 class="section-title">Comfy All Day. Cosy All Year.<br>Sustainably Made. #BeOutside</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.thesusoutdoors.com/cdn/shop/files/sustainable-hiking-boot-black.png?v=1686559314&width=600" alt="Rain Boots">
+                <h3>Rain</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://www.thesusoutdoors.com/cdn/shop/files/ethical-green-hiking-boots_f5de9aa0-612b-4a23-afe7-55abc44400aa.png?v=1686603134&width=600" alt="All Weather">
+                <h3>All Weather</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://www.thesusoutdoors.com/cdn/shop/files/sustainable-hiking-boot-green_d9bf3eed-d916-4805-a085-d74bc0ab2e1d.png?v=1686600050&width=600" alt="Snow">
+                <h3>Snow</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://www.thesusoutdoors.com/cdn/shop/files/comfortable-hiking-boot-farrah-blue_d3d9be52-3817-4e0d-94a9-74858fb01320.png?v=1686558512&width=600" alt="Sun">
+                <h3>Sun</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission">
+        <div class="container">
+            <h2 class="section-title">Our mission at Thesus is to help you Be Outside, connecting to yourself, your community, and the Planet.</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Archive Allegra">
+                    <h3>The Archive Allegra - Small Scuffs, Big Savings</h3>
+                    <p>★★★★★ (62)</p>
+                    <p class="price">LE 7,087.00 EGP</p>
+                    <button class="btn">Choose options</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://i.ibb.co/bTzNqtW/The-Weekend-Boot-in-Beige-Thesus-Outdoors.jpg" alt="The Weekend Boot Beige">
+                    <h3>The Weekend Boot Beige</h3>
+                    <p>★★★★★ (115)</p>
+                    <p class="price">LE 14,318.00 EGP</p>
+                    <button class="btn">Choose options</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Weekend Boot Sage">
+                    <h3>The Weekend Boot Sage</h3>
+                    <p>★★★★★ (318)</p>
+                    <p class="price">LE 14,318.00 EGP</p>
+                    <button class="btn">Choose options</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Weekend Boot Black">
+                    <h3>The Weekend Boot Black</h3>
+                    <p>★★★★★ (219)</p>
+                    <p class="price">LE 14,318.00 EGP</p>
+                    <button class="btn">Choose options</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Section -->
+    <section class="container eco">
+        <div>
+            <h2>Thesus footwear is thoughtfully designed from natural and recycled materials</h2>
+            <p>Each pair diverts ~1.2 kg of waste from our waterways and landfill, reduces 20kg of CO2 from the atmosphere, and conserves 10L of water when compared to your traditional leather boots.</p>
+            <a href="#" class="btn">Learn more</a>
+        </div>
+        <div class="eco-img">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2026&q=80" alt="Eco Materials">
+        </div>
+    </section>
+
+    <!-- Press -->
+    <section class="press container" style="padding-top: 50px;">
+        <h2 class="section-title">In the Press</h2>
+        <div class="press-logos">
+            <img width="100px" height="300px" src="https://www.thesusoutdoors.com/cdn/shop/files/oprah-magazine-logo_d31c7a35-3249-4ad4-88cd-ce2d91fb3365.png?v=1686325307&width=400" alt="NYT">
+            <img width="100px" height="300px" src="https://www.thesusoutdoors.com/cdn/shop/files/NYTStyle-magazine-logo.png?v=1686325305&width=400" alt="Outside">
+            <img width="100px" height="300px" src="https://www.thesusoutdoors.com/cdn/shop/files/gear-patrol-logo.png?v=1686325306&width=400" alt="Gear Patrol">
+            <img width="100px" height="300px" src="https://www.thesusoutdoors.com/cdn/shop/files/outside-magazine-logo.png?v=1686325306&width=400" alt="O Magazine">
+        </div>
+    </section>
+
+    <!-- Instagram -->
+    <section class="instagram">
+        <div class="container">
+            <h2 class="section-title">Join Us on Instagram<br>@Thesus_Outdoors</h2>
+            <div class="ig-grid">
+                <div class="ig-post">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IG Post 1">
+                </div>
+                <div class="ig-post">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IG Post 1">
+                </div>
+                <div class="ig-post">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IG Post 4">
+                </div>
+                <div class="ig-post">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="IG Post 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Let's stay in touch!</h2>
+            <p>Subscribe to our newsletter. Get $10 off your first purchase, exclusive offers and outdoor tips, trips and education.</p>
+            <form>
+                <input type="email" placeholder="Your e-mail">
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>THESUS</h3>
+                <p>Socially and environmentally progressive outdoor footwear</p>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-pinterest"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Our Shop</h3>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">The Weekend Boot™</a></li>
+                    <li><a href="#">The Midday Mini Boot™</a></li>
+                    <li><a href="#">The Winter Weekend Boot Z™</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Thesus™ Gift Card</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Size guide</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Wear and Care FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>About us</h3>
+                <ul>
+                    <li><a href="#">Values</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <div class="payment-icons">
+              <i class="fab fa-paypal"></i>
+                <i class="fab fa-github"></i>
+              <i class="fab fa-whatsapp"></i>
+                <!-- Add more -->
+            </div>
+            <div class="copyright">
+                © 2025, Thesus™ Outdoors Powered by Shopify | Refund policy • Privacy policy • Terms of service • Shipping policy • Contact information
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(255,255,255,0.98)';
+            } else {
+                header.style.background = 'rgba(255,255,255,0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
